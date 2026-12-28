@@ -5,6 +5,11 @@ Repositories/SoC-TC-002
 Repositories/utils/starmap
 Repositories/naev-plugins/
 
+Repositories/Description-Vide-SoC-dat-???.txt
+
+Repositories/utils/modif/*/dat
+Repositories/utils/modif/*/__pycache__/
+
 appdata-SoC/collisions
 appdata-SoC/nebula
 appdata-SoC/saves
