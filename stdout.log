@@ -1,0 +1,55 @@
+ Naev v0.8.2 (x86_64-pc-linux-gnu)
+AppImage not detected.
+BFD backtrace catching enabled.
+Enabling developer mode.
+Found ndata: dat
+Reset language to "en"
+ Hoshikaze 2250 - Stars of Call - NAEV Total Conversion
+
+SDL: 2.30.0 [compiled: 2.30.0]
+
+OpenGL Drawable Created: 1200x900@24bpp
+r: 8, g: 8, b: 8, a: 0, db: yes, fsaa: 16, tex: 32768
+vsync: yes, mm: yes, compress: no, npot: yes
+Renderer: NVIDIA GeForce GT 1030/PCIe/SSE2
+Version: 3.1.0 NVIDIA 580.196.07
+
+Sound is disabled!
+Loaded 16 Nebula Layers
+Loaded 33 Commodities
+Loaded 51 Factions
+Loaded 25 AI Profiles
+Loaded 0 Missions
+Loaded 0 Events
+Loaded 235 Outfits
+Loaded 41 Ships
+Loaded 61 Fleets
+Loaded 74 tech groups
+Loaded 2182 Star Systems
+       with 1362 Planets
+Loaded 0 UniDiffs
+Loaded 0 map decorators.
+Reached main menu
+Planet 'Apekoram' not found in planetname stack
+Planet 'Asteroid Cluster 812956' not found in planetname stack
+Planet 'Asteroids Field 178415' not found in planetname stack
+Planet 'Asteroids Field 258103' not found in planetname stack
+Planet 'Asteroids Field 468021' not found in planetname stack
+Planet 'Asteroids Field 546871' not found in planetname stack
+Planet 'Asteroids Field 658721' not found in planetname stack
+Planet 'Asteroids Field 920145' not found in planetname stack
+Planet 'Erlith' not found in planetname stack
+Planet 'Gl 367 b' not found in planetname stack
+Planet 'Kapteyn b' not found in planetname stack
+Planet 'Kapteyn c' not found in planetname stack
+Planet 'Seynbeg Kemae' not found in planetname stack
+Planet 'Sshain al Iinaal' not found in planetname stack
+Planet 'Asteroids Field 720185' not found in planetname stack
+Planet 'Iinaal' not found in planetname stack
+Planet 'Asteroids Field 178415' not found in planetname stack
+Planet 'Asteroids Field 258103' not found in planetname stack
+Planet 'Asteroids Field 468021' not found in planetname stack
+Planet 'Asteroids Field 546871' not found in planetname stack
+Planet 'Asteroids Field 658721' not found in planetname stack
+Planet 'Asteroids Field 920145' not found in planetname stack
+Planet 'Asteroids Field 720185' not found in planetname stack
